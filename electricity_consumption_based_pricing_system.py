@@ -527,9 +527,6 @@ while are_more_consumers:
             other_highest_consumption_bill = lighting_single_total_fee
         
         
-        
-
-
 print(f"There are {industry_consumer_count} consumers for industry.")
 print(f"There are {industry_consumer_count * 100 / consumer_count} % consumers for industry.")
 print(f"Total  electricity consumption in this period for industry is {total_consumption_industry} kWh.")
