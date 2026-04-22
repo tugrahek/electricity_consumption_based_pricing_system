@@ -528,10 +528,6 @@ while are_more_consumers:
         
         
         
-    
-            
-        
-    
 
 
 print(f"There are {industry_consumer_count} consumers for industry.")
